@@ -1,0 +1,91 @@
+{
+  "saludos": {
+    "keywords": ["hola", "buenas", "holis", "hey"],
+    "respuestas": [
+      "Hola 👋",
+      "Buenas 😎",
+      "Qué tal",
+      "Hola, ¿en qué te ayudo?"
+    ]
+  },
+  "despedidas": {
+    "keywords": ["chau", "adios", "nos vemos"],
+    "respuestas": [
+      "Nos vemos 👋",
+      "Chau 😄",
+      "Hasta luego"
+    ]
+  },
+  "estado": {
+    "keywords": ["como estas", "todo bien", "que tal estas"],
+    "respuestas": [
+      "Todo bien 😎 ¿y vos?",
+      "Acá ando, listo para ayudar 💻",
+      "Perfecto, ¿qué necesitás?"
+    ]
+  },
+  "nticx": {
+    "keywords": ["nticx", "tecnologia", "informatica"],
+    "respuestas": [
+      "NTICx es una materia sobre tecnología, redes y herramientas digitales 💻",
+      "En NTICx aprendés sobre el mundo digital y cómo usarlo",
+      "Es clave para entender la tecnología actual 🌐"
+    ]
+  },
+  "programacion": {
+    "keywords": ["programacion", "codigo", "programar"],
+    "respuestas": [
+      "Programar es crear soluciones usando código 💻",
+      "El código es como darle instrucciones a la computadora",
+      "Programar te permite crear apps, juegos y más 🚀"
+    ]
+  },
+  "html": {
+    "keywords": ["html", "pagina web"],
+    "respuestas": [
+      "HTML es la estructura de una página web 🧱",
+      "Con HTML armás el contenido de la web",
+      "Es el primer paso para crear sitios web 🌐"
+    ]
+  },
+  "css": {
+    "keywords": ["css", "estilos"],
+    "respuestas": [
+      "CSS sirve para diseñar y dar estilo a una web 🎨",
+      "Con CSS hacés que tu página se vea linda",
+      "Es como la ropa de una página web 😎"
+    ]
+  },
+  "javascript": {
+    "keywords": ["javascript", "js"],
+    "respuestas": [
+      "JavaScript le da vida a las páginas web ⚡",
+      "Con JS podés hacer interacciones y animaciones",
+      "Es el lenguaje clave del frontend 💻"
+    ]
+  },
+  "python": {
+    "keywords": ["python"],
+    "respuestas": [
+      "Python es un lenguaje fácil y poderoso 🐍",
+      "Se usa para IA, web y automatización",
+      "Es ideal para empezar a programar 🚀"
+    ]
+  },
+  "ayuda": {
+    "keywords": ["ayuda", "no entiendo", "explica"],
+    "respuestas": [
+      "Decime qué no entendés y te ayudo 👀",
+      "Estoy para ayudarte 💪",
+      "Explicame tu duda y lo vemos juntos"
+    ]
+  },
+  "error": {
+    "keywords": ["error", "no funciona", "bug"],
+    "respuestas": [
+      "Los errores son parte del proceso 😅",
+      "Revisá bien el código, seguro es algo chiquito",
+      "Todo programador pelea con bugs 🐛"
+    ]
+  }
+}
